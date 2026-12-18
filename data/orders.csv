@@ -1,0 +1,5 @@
+order_id,email,status,items,carrier,tracking_number,estimated_delivery
+NG-1001,sara@example.com,shipped,AeroBuds Pro,UPS,1Z999AA10123456784,2026-12-20
+NG-1002,ali@example.com,processing,PulseBand 2; VoltDock 3-in-1,,,2026-12-23
+NG-1003,john@example.com,delivered,TrailPack 20L,FedEx,612999AA10123,2026-12-15
+NG-1004,maria@example.com,cancelled,AeroBuds Pro,,,
